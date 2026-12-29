@@ -1,0 +1,1 @@
+import{i,n,r,t}from"./thumbs.BwNBpEMe.js";var e=n();i(()=>{r(e),t(e)});

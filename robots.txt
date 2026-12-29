@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nihadaev.github.io/zycko-site/sitemap-index.xml
